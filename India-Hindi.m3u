@@ -1,5 +1,51 @@
-
 #EXTM3U
 
-#EXTINF:-1 tvg-name="Colors TV" group-title="INDIA HINDI",Colors TV
-http://official-streaming-service.com/stream/colors_tv.m3u8
+#EXTINF:-1, IN: ZEE ACTION
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5034.ts
+#EXTINF:-1, IN: ZEE BOLLYWOOD HD
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5024.ts
+#EXTINF:-1, IN: ZEE CINEMA
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5033.ts
+#EXTINF:-1, IN: ZEE CINEMA HD
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5032.ts
+#EXTINF:-1, IN: ZEE CINEMA UK
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5043.ts
+#EXTINF:-1, IN: ZEE CLASSIC
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5041.ts
+#EXTINF:-1, IN: ZEE MIX
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5029.ts
+#EXTINF:-1, IN: ZEE Business/NEWS
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5025.ts
+#EXTINF:-1, IN: ZEE PUNJABI
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5026.ts
+#EXTINF:-1, IN: ZEE SMILE
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5045.ts
+#EXTINF:-1, IN: ZEE TV HD
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5031.ts
+#EXTINF:-1, IN: ZEE TV HD BACKUP
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5030.ts
+#EXTINF:-1, IN: ZEE TV UK
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5040.ts
+#EXTINF:-1, IN: ZING
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5042.ts
+#EXTINF:-1, IN: ZEE MARATHI
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/4947.ts
+#EXTINF:-1, IN: ZEE PUNJAB
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/4913.ts
+#EXTINF:-1, IN: ZEE CLASSIC
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5044.ts
+#EXTINF:-1, IN: COLORS HD
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5008.ts
+#EXTINF:-1, IN: COLORS UK
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5011.ts
+#EXTINF:-1, IN: SONY MAX 2
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5016.ts
+#EXTINF:-1, IN: SONY MAX UK
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5015.ts
+#EXTINF:-1, IN: SONY TV
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5017.ts
+#EXTINF:-1, IN: SONY TV HD
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5018.ts
+#EXTINF:-1, IN: STAR GOLD
+http://www.bozhd.eu:8000/live/upc82/utcyYYZPc0/5019.ts
+
