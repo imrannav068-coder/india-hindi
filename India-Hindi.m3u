@@ -1,0 +1,20 @@
+
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Colors TV" group-title="INDIA HINDI" tvg-logo="",Colors TV
+https://ADD-STREAM-URL-HERE
+
+#EXTINF:-1 tvg-name="Star Plus" group-title="INDIA HINDI" tvg-logo="",Star Plus
+https://ADD-STREAM-URL-HERE
+
+#EXTINF:-1 tvg-name="Sony TV" group-title="INDIA HINDI" tvg-logo="",Sony TV
+https://ADD-STREAM-URL-HERE
+
+#EXTINF:-1 tvg-name="Zee TV" group-title="INDIA HINDI" tvg-logo="",Zee TV
+https://ADD-STREAM-URL-HERE
+
+#EXTINF:-1 tvg-name="Sony SAB" group-title="INDIA HINDI" tvg-logo="",Sony SAB
+https://ADD-STREAM-URL-HERE
+
+#EXTINF:-1 tvg-name="Star Bharat" group-title="INDIA HINDI" tvg-logo="",Star Bharat
+https://ADD-STREAM-URL-HERE
