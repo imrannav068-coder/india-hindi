@@ -2,19 +2,4 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-name="Colors TV" group-title="INDIA HINDI",Colors TV
-https://example.com/colors.m3u8
-
-#EXTINF:-1 tvg-name="Star Plus" group-title="INDIA HINDI",Star Plus
-https://example.com/starplus.m3u8
-
-#EXTINF:-1 tvg-name="Sony TV" group-title="INDIA HINDI",Sony TV
-https://example.com/sonytv.m3u8
-
-#EXTINF:-1 tvg-name="Zee TV" group-title="INDIA HINDI",Zee TV
-https://example.com/zeetv.m3u8
-
-#EXTINF:-1 tvg-name="Sony SAB" group-title="INDIA HINDI",Sony SAB
-https://example.com/sonysab.m3u8
-
-#EXTINF:-1 tvg-name="Star Bharat" group-title="INDIA HINDI",Star Bharat
-https://example.com/starbharat.m3u8
+http://official-streaming-service.com/stream/colors_tv.m3u8
