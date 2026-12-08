@@ -1,6 +1,12 @@
 #EXTM3U
 #PLAYLIST:Popular India IPTV - CODECS.COM
 
+#EXT-X-STREAM-INF:BANDWIDTH=896000,RESOLUTION=512x288
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b896000.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1928000,RESOLUTION=704x396
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
+
+
 #EXTINF:-1 tvg-id="4TVNews.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png" group-title="News",4TV News (576p)
 http://103.245.195.80:9500/play/a02x/index.m3u8
 
